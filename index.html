@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Pendaftaran Event Kampus</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <!-- Landing Page -->
+  <h1>Seminar Teknologi Kampus</h1>
+  <div class="info">
+    <p>Seminar membahas perkembangan teknologi terkini.</p>
+    <p><b>Tanggal:</b> 20 Februari 2026</p>
+    <p><b>Lokasi:</b> Aula Kampus</p>
+    <p><b>Jumlah Peserta:</b> <span id="count">0</span> / 50</p>
+  </div>
+
+  <!-- Form Pendaftaran -->
+  <form id="form">
+    <input type="text" id="nama" placeholder="Nama Lengkap">
+    <input type="text" id="email" placeholder="Email">
+    <input type="text" id="hp" placeholder="Nomor HP">
+
+    <select id="kategori">
+      <option value="">-- Pilih Kategori --</option>
+      <option value="Mahasiswa">Mahasiswa</option>
+      <option value="Umum">Umum</option>
+    </select>
+
+    <button type="submit">Daftar</button>
+  </form>
+
+  <div class="message" id="message"></div>
+
+  <!-- Data Peserta -->
+  <div class="list">
+    <h3>Daftar Peserta</h3>
+    <ul id="peserta"></ul>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
